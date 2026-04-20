@@ -19,12 +19,12 @@ This project introduces an **AI-assisted cloud optimization system** that contin
 - Identifies **unattached EBS volumes**
 - Detects **unused Elastic IPs**
 
-### 🌐 Multi-Account Monitoring *(New)*
+### 🌐 Multi-Account Monitoring 
 - Iterates over any number of AWS accounts via **STS `AssumeRole`**
 - Each account is scanned with temporary, least-privilege credentials
 - Organisation-wide totals + per-account breakdown in every report
 
-### 🔐 Role-Based Access Control (RBAC) *(New)*
+### 🔐 Role-Based Access Control (RBAC) 
 - Token-based authentication replaces single shared password
 - Two built-in roles: **Admin** (full lifecycle control) and **Viewer** (read-only)
 - Tokens stored in DynamoDB `ai-rbac-users`; rotate without code changes
@@ -238,7 +238,6 @@ This system is suited for:
 ## 📈 Future Improvements
 
 - Automated cost forecasting using AWS Cost Explorer
-- Slack / Teams notifications
 - Terraform module for one-click cross-account role deployment
 - Web dashboard for report visualization
 
